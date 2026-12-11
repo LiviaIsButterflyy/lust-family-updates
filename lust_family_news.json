@@ -1,57 +1,57 @@
 {
   "game": {
-    "version": "0.2.0",
-    "download_url": "https://your-link-here.com"
+    "version": "0.2.20",
+    "download_url": ""
   },
   "news": [
     {
-      "id": "news_005",
-      "title": "Work on the Next Update Has Already Started!",
-      "description": "Development on the next update is already underway. Follow our Patreon and Discord to stay up to date, see previews, and keep track of upcoming content for Lust Family.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_005.webp",
+      "id": "news_009",
+      "title": "New Exclusive Content Is Here!",
+      "description": "A new wave of exclusive content is now available for Housemate, Homeowner, and higher-tier supporters! Discover new characters, encounters, and stories while development on the next public update continues.",
+      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_009.webp",
       "url": ""
     },
     {
-      "id": "news_004",
-      "title": "A New Family Morning Event",
-      "description": "Sunday morning gets a lot more fun with a new family event featuring Twister. Expect playful moments, new interactions, and a scene that adds more life to the house.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_004.webp",
+      "id": "news_008",
+      "title": "Introducing Side Stories!",
+      "description": "Discover a new way to experience Lust Family. Side Stories brings exclusive scenarios and alternative adventures beyond the main storyline. Explore the new Side Stories section directly from your in-game phone.",
+      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_008.webp",
       "url": ""
     },
     {
-      "id": "news_003",
-      "title": "Becca Arrives in Extra Girls",
-      "description": "Becca is now part of the Extra Girls content. A beautiful married woman, new events, tension, intrigue, and spicy moments make her one of the highlights of the current update.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_003.webp",
+      "id": "news_007",
+      "title": "Extra Girls Gets Even Bigger!",
+      "description": "New faces, unexpected encounters, and exciting opportunities await! The latest Extra Girls update expands the world of Lust Family with new characters, events, and exclusive content for supporters.",
+      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_007.webp",
       "url": ""
     },
     {
-      "id": "news_002",
-      "title": "Help Decide the Next Main Girl Focus!",
-      "description": "Want more events for your favorite girl? Now is your chance to help decide who will receive the biggest focus in the next update. Your vote can influence the direction of upcoming content.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_002.webp",
-      "url": "https://www.patreon.com/Livia_isButterfly_ofc/posts/first-official-176295636?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
+      "id": "news_006",
+      "title": "Lust Family v0.2.20 - DLC Compatibility Update",
+      "description": "Version 0.2.20 introduces the changes required to support the latest DLC content. This release is currently available to Housemate, Homeowner, and higher-tier supporters. The next public update is still in development.",
+      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_006.webp",
+      "url": ""
     },
     {
       "id": "news_001",
       "title": "Lust Family v0.2.0 Is Here!",
       "description": "Version 0.2.0 brings new university events, improvements to the economy, new discoveries, and the arrival of Becca in Extra Girls. This update expands the game with more content and new possibilities.",
       "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_001.webp",
-      "url": "https://www.patreon.com/Livia_isButterfly_ofc/posts/this-is-my-life-176320006?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
+      "url": "https://www.patreon.com/Livia_isButterfly_ofc/posts/this-is-my-life-176320006"
     }
   ],
   "dlcs": {
     "extra_girls": {
-      "version": "0.2.0"
+      "version": "0.2.20"
     },
     "gallery": {
-      "version": "0.2.0"
+      "version": "0.2.20"
     },
     "gallery_unlock": {
       "version": "0.2.0"
     },
     "photo_collection": {
-      "version": "0.1.0"
+      "version": "0.2.20"
     },
     "wallpapers": {
       "version": "0.1.0"
@@ -64,6 +64,9 @@
     },
     "cheats": {
       "version": "0.1.0"
+    },
+    "side_stories": {
+      "version": "0.2.20"
     }
   }
 }
