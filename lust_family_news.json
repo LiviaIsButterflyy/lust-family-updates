@@ -1,13 +1,20 @@
 {
   "game": {
-    "version": "0.2.20",
+    "version": "0.3.0",
     "download_url": ""
   },
   "news": [
     {
+      "id": "news_010",
+      "title": "Lust Family v0.3.0 - A New Beginning!",
+      "description": "A major new update has arrived! Discover new character events, expanded storylines, a completely redesigned phone messaging system, new exclusive content, Patreon integration, and Android support. A new game is required to experience all the improvements.",
+      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_010.webp",
+      "url": ""
+    },
+    {
       "id": "news_009",
       "title": "New Exclusive Content Is Here!",
-      "description": "A new wave of exclusive content is now available for Housemate, Homeowner, and higher-tier supporters! Discover new characters, encounters, and stories while development on the next public update continues.",
+      "description": "A new wave of exclusive content is now available for Housemate, Homeowner, and higher-tier supporters! Discover new characters, encounters, and stories.",
       "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_009.webp",
       "url": ""
     },
@@ -25,48 +32,35 @@
       "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_007.webp",
       "url": ""
     },
-    {
-      "id": "news_006",
-      "title": "Lust Family v0.2.20 - DLC Compatibility Update",
-      "description": "Version 0.2.20 introduces the changes required to support the latest DLC content. This release is currently available to Housemate, Homeowner, and higher-tier supporters. The next public update is still in development.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_006.webp",
-      "url": ""
-    },
-    {
-      "id": "news_001",
-      "title": "Lust Family v0.2.0 Is Here!",
-      "description": "Version 0.2.0 brings new university events, improvements to the economy, new discoveries, and the arrival of Becca in Extra Girls. This update expands the game with more content and new possibilities.",
-      "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_001.webp",
-      "url": "https://www.patreon.com/Livia_isButterfly_ofc/posts/this-is-my-life-176320006"
-    }
+
   ],
   "dlcs": {
     "extra_girls": {
-      "version": "0.2.20"
+      "version": "0.3.0"
     },
     "gallery": {
-      "version": "0.2.20"
+      "version": "0.3.0"
     },
     "gallery_unlock": {
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "photo_collection": {
-      "version": "0.2.20"
+      "version": "0.3.0"
     },
     "wallpapers": {
-      "version": "0.1.0"
+      "version": "0.3.0"
     },
     "wallpapers_4k": {
       "version": ""
     },
     "wallpapers_unlock": {
-      "version": "0.1.0"
+      "version": "0.3.0"
     },
     "cheats": {
-      "version": "0.1.0"
+      "version": "0.3.0"
     },
     "side_stories": {
-      "version": "0.2.20"
+      "version": "0.3.0"
     }
   }
 }
