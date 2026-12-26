@@ -1,9 +1,16 @@
 {
   "game": {
-    "version": "0.3.0",
+    "version": "0.3.36",
     "download_url": ""
   },
   "news": [
+    {
+    "id": "news_011",
+    "title": "Lust Family v0.3.36 - Bug Fix Update!",
+    "description": "A new patch is available! This update includes fixes for character progression, event conditions, translations, DLC compatibility, and gameplay issues. Existing v0.3.0 saves remain compatible. No new game is required.",
+    "banner": "https://raw.githubusercontent.com/LiviaIsButterflyy/lust-family-updates/main/news_011.webp",
+    "url": "https://www.patreon.com/Livia_isButterfly_ofc/posts/lust-family-v0-3-179447923?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
+    },
     {
       "id": "news_010",
       "title": "Lust Family v0.3.0 - A New Beginning!",
